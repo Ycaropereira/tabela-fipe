@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://tabela-fipe.vercel.app"),
+  metadataBase: new URL("https://tabela-fipe-tau.vercel.app"),
   title: "Tabela FIPE - Consulta de Preço por Marca, Modelo e Ano",
   description:
     "Consulte a Tabela FIPE de carros, motos e caminhões. Selecione marca, modelo e ano para ver o preço médio e dados de referência.",

@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://tabela-fipe.vercel.app/sitemap.xml",
+    sitemap: "https://tabela-fipe-tau.vercel.app/sitemap.xml",
   };
 }
